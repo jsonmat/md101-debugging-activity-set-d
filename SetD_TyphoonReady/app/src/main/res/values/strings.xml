@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Typhoon Ready</string>
+    <string name="title">Typhoon Ready</string>
+    <string name="subtitle">Stay Safe This Rainy Season</string>
+    <string name="storm_desc">A rain cloud with lightning</string>
+    <string name="btn_view">View Checklist</string>
+    <string name="detail_title">Typhoon Checklist</string>
+    <string name="gobag_label">Go-Bag</string>
+    <string name="gobag">• Drinking water and canned food\n• Flashlight, extra batteries and a power bank\n• First aid kit and medicines\n• Copies of important documents in a plastic bag</string>
+    <string name="during_label">During the Typhoon</string>
+    <string name="during">1. Stay indoors and away from windows.\n2. Listen to the radio for PAGASA updates.\n3. Unplug appliances if the water starts to rise.\n4. Go to the evacuation center when told to.</string>
+</resources>
